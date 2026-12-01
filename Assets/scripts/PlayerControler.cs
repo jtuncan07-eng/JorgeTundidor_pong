@@ -25,7 +25,6 @@ public class PlayerControler : MonoBehaviour
         {
             MovePaddleIA();
         }
-        MovePaddle();
     }
     void MovePaddle()
     {
